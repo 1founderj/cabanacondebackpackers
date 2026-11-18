@@ -1,14 +1,17 @@
 import type { ReactNode } from "react";
-import { BUSINESS, ROOMS, formatDate, LAST_UPDATED, waLink, type Lang, type RoomId } from "@/content/site-data";
+import { getDict } from "@/content/i18n";
+import {
+  BUSINESS,
+  LAST_UPDATED,
+  ROOMS,
+  formatDate,
+  waLink,
+  type Locale,
+} from "@/content/site-data";
 
-export const ROOM_NAMES: Record<RoomId, Record<Lang, string>> = {
-  matrimonial: { es: "Matrimonial", en: "Double bed room" },
-  doble: { es: "Doble", en: "Twin room" },
-  simple: { es: "Simple", en: "Single room" },
-};
-
-export function roomList(lang: Lang) {
-  return ROOMS.map((r) => ({ ...r, name: ROOM_NAMES[r.id][lang] }));
+export function roomList(locale: Locale) {
+  const t = getDict(locale);
+  return ROOMS.map((r) => ({ ...r, name: t.roomNames[r.id] }));
 }
 
 export function WhatsAppIcon({ className = "size-5" }: { className?: string }) {
@@ -21,7 +24,14 @@ export function WhatsAppIcon({ className = "size-5" }: { className?: string }) {
 
 export function ArrowIcon() {
   return (
-    <svg viewBox="0 0 20 20" aria-hidden="true" className="size-4" fill="none" stroke="currentColor" strokeWidth="2">
+    <svg
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      className="size-4"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+    >
       <path d="M4 10h12M11 5l5 5-5 5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
@@ -51,7 +61,11 @@ export function WaButton({
   );
 }
 
-export function PhoneLink({ className = "font-semibold underline underline-offset-4" }: { className?: string }) {
+export function PhoneLink({
+  className = "font-semibold underline underline-offset-4",
+}: {
+  className?: string;
+}) {
   return (
     <a href={`tel:${BUSINESS.phoneE164}`} className={className}>
       {BUSINESS.phoneDisplay}
@@ -59,22 +73,20 @@ export function PhoneLink({ className = "font-semibold underline underline-offse
   );
 }
 
-export function DataNotice({ lang, kind }: { lang: Lang; kind: "rates" | "buses" }) {
-  const date = formatDate(LAST_UPDATED, lang);
-  const text = {
-    rates: {
-      es: `Tarifas informadas por el hostal. Última actualización: ${date}. Confirma tu tarifa final y la disponibilidad por WhatsApp.`,
-      en: `Rates provided by the hostel. Last updated: ${date}. Confirm your final rate and availability on WhatsApp.`,
-    },
-    buses: {
-      es: `Horarios informados por el hostal. Última actualización: ${date}. Los horarios pueden cambiar: confirma con la empresa antes de viajar.`,
-      en: `Schedules provided by the hostel. Last updated: ${date}. Times may change: confirm with the bus company before you travel.`,
-    },
-  };
-  return <p className="notice">{text[kind][lang]}</p>;
+export function DataNotice({ locale, kind }: { locale: Locale; kind: "rates" | "buses" }) {
+  const t = getDict(locale);
+  return <p className="notice">{t.notices[kind](formatDate(LAST_UPDATED, locale))}</p>;
 }
 
-export function PageIntro({ eyebrow, title, children }: { eyebrow: string; title: string; children?: ReactNode }) {
+export function PageIntro({
+  eyebrow,
+  title,
+  children,
+}: {
+  eyebrow: string;
+  title: string;
+  children?: ReactNode;
+}) {
   return (
     <header className="container-lg pt-14 pb-10 md:pt-20 md:pb-14 reveal">
       <p className="eyebrow">{eyebrow}</p>
@@ -87,13 +99,35 @@ export function PageIntro({ eyebrow, title, children }: { eyebrow: string; title
 /* Ilustración de montañas (gráfica, no fotografía). */
 export function MountainArt() {
   return (
-    <svg viewBox="0 0 400 520" className="h-full w-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg
+      viewBox="0 0 400 520"
+      className="h-full w-full"
+      preserveAspectRatio="xMidYMid slice"
+      aria-hidden="true"
+    >
       <rect width="400" height="520" fill="var(--ochre)" />
       <circle cx="270" cy="170" r="54" fill="var(--background)" opacity="0.85" />
-      <path d="M0 300 L80 210 L140 260 L220 160 L300 250 L360 200 L400 240 V520 H0Z" fill="var(--primary)" opacity="0.75" />
-      <path d="M0 360 L60 300 L130 350 L210 270 L290 340 L350 300 L400 330 V520 H0Z" fill="var(--primary-hover)" />
-      <path d="M0 430 L90 370 L170 420 L260 360 L340 410 L400 380 V520 H0Z" fill="var(--night)" opacity="0.9" />
-      <path d="M150 520 C 180 470, 200 450, 260 440" stroke="var(--ochre)" strokeWidth="3" fill="none" strokeDasharray="6 8" />
+      <path
+        d="M0 300 L80 210 L140 260 L220 160 L300 250 L360 200 L400 240 V520 H0Z"
+        fill="var(--primary)"
+        opacity="0.75"
+      />
+      <path
+        d="M0 360 L60 300 L130 350 L210 270 L290 340 L350 300 L400 330 V520 H0Z"
+        fill="var(--primary-hover)"
+      />
+      <path
+        d="M0 430 L90 370 L170 420 L260 360 L340 410 L400 380 V520 H0Z"
+        fill="var(--night)"
+        opacity="0.9"
+      />
+      <path
+        d="M150 520 C 180 470, 200 450, 260 440"
+        stroke="var(--ochre)"
+        strokeWidth="3"
+        fill="none"
+        strokeDasharray="6 8"
+      />
     </svg>
   );
 }

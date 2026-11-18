@@ -1,7 +1,10 @@
-// Única fuente de verdad: teléfono, tarifas, buses y fecha de actualización.
-// Edita aquí y toda la web se actualiza.
+// Única fuente de verdad de los DATOS: teléfono, tarifas, buses y fecha de actualización.
+// Los TEXTOS viven en src/content/locales/<idioma>.ts.
+// Edita aquí los datos y toda la web se actualiza en todos los idiomas.
 
-export type Lang = "es" | "en";
+import { DATE_LOCALES, type Locale } from "./locale";
+
+export { DEFAULT_LOCALE, LOCALES, type Locale } from "./locale";
 
 export const LAST_UPDATED = "2026-10-30";
 
@@ -42,15 +45,18 @@ export const ROOMS: {
 export const MIN_PRICE = Math.min(...ROOMS.map((r) => r.price));
 export const TOTAL_ROOMS = ROOMS.reduce((n, r) => n + r.count, 0);
 
-export const BUSES: { company: string; times: string[] }[] = [
+/** Empresas de bus. El nombre visible de cada una está en el diccionario (gettingHere.buses.names). */
+export type BusCompany = "Trasandino" | "Andalucía" | "Bus turístico";
+
+export const BUSES: { company: BusCompany; times: string[] }[] = [
   { company: "Trasandino", times: ["12:00", "01:00"] },
   { company: "Andalucía", times: ["13:00"] },
   { company: "Bus turístico", times: ["03:00"] },
 ];
 
-export function formatDate(iso: string, lang: Lang) {
+export function formatDate(iso: string, locale: Locale) {
   const [y = 2026, m = 1, d = 1] = iso.split("-").map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(lang === "es" ? "es-PE" : "en-GB", {
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(DATE_LOCALES[locale], {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -58,48 +64,45 @@ export function formatDate(iso: string, lang: Lang) {
   });
 }
 
+/**
+ * Rutas por idioma. El `satisfies` obliga a que cada página exista en TODOS los
+ * idiomas de LOCALES: si añades un idioma y olvidas una ruta, falla el typecheck.
+ */
 export const PATHS = {
-  home: { es: "/", en: "/en" },
-  rooms: { es: "/habitaciones", en: "/en/rooms" },
-  services: { es: "/servicios", en: "/en/services" },
-  colca: { es: "/colca", en: "/en/colca" },
-  gettingHere: { es: "/como-llegar", en: "/en/getting-here" },
-  book: { es: "/reservar", en: "/en/book" },
-} as const;
+  home: { es: "/", en: "/en", pt: "/pt", de: "/de", fr: "/fr" },
+  rooms: {
+    es: "/habitaciones",
+    en: "/en/rooms",
+    pt: "/pt/quartos",
+    de: "/de/zimmer",
+    fr: "/fr/chambres",
+  },
+  services: {
+    es: "/servicios",
+    en: "/en/services",
+    pt: "/pt/servicos",
+    de: "/de/leistungen",
+    fr: "/fr/services",
+  },
+  colca: { es: "/colca", en: "/en/colca", pt: "/pt/colca", de: "/de/colca", fr: "/fr/colca" },
+  gettingHere: {
+    es: "/como-llegar",
+    en: "/en/getting-here",
+    pt: "/pt/como-chegar",
+    de: "/de/anreise",
+    fr: "/fr/comment-venir",
+  },
+  book: {
+    es: "/reservar",
+    en: "/en/book",
+    pt: "/pt/reservar",
+    de: "/de/buchen",
+    fr: "/fr/reserver",
+  },
+} satisfies Record<string, Record<Locale, string>>;
 
 export type PageKey = keyof typeof PATHS;
 
-export const WA_MESSAGES = {
-  general: {
-    es: "Hola, quisiera consultar disponibilidad en Cabanaconde Backpackers. Fechas: __ · Personas: __",
-    en: "Hi, I'd like to check availability at Cabanaconde Backpackers. Dates: __ · Guests: __",
-  },
-  room: {
-    es: (type: string) => `Hola, me interesa una habitación ${type} del __ al __ para __ persona(s)`,
-    en: (type: string) => `Hi, I'm interested in a ${type} from __ to __ for __ guest(s)`,
-  },
-  puno: {
-    es: "Hola, quisiera reservar el bus Cabanaconde–Puno para el día __",
-    en: "Hi, I'd like to book the Cabanaconde–Puno bus for __",
-  },
-};
-
-export function pageHead(lang: Lang, page: PageKey, title: string, description: string) {
-  const other: Lang = lang === "es" ? "en" : "es";
-  return {
-    meta: [
-      { title },
-      { name: "description", content: description },
-      { property: "og:title", content: title },
-      { property: "og:description", content: description },
-      { property: "og:type", content: "website" },
-      { property: "og:locale", content: lang === "es" ? "es_PE" : "en_US" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [
-      { rel: "alternate", hrefLang: lang, href: PATHS[page][lang] },
-      { rel: "alternate", hrefLang: other, href: PATHS[page][other] },
-      { rel: "alternate", hrefLang: "x-default", href: PATHS[page].es },
-    ],
-  };
+export function pathTo(page: PageKey, locale: Locale): string {
+  return PATHS[page][locale];
 }

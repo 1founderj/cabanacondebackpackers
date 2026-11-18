@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GettingHerePage } from "@/components/site/pages";
-import { pageHead } from "@/content/site-data";
+import { pageHead } from "@/content/i18n";
 
 export const Route = createFileRoute("/en/getting-here")({
-  head: () => pageHead("en", "gettingHere", "Getting here and buses | Cabanaconde Backpackers", "Location on Cabanaconde's Plaza de Armas and bus times from Arequipa."),
+  head: () => pageHead("en", "gettingHere"),
   component: () => <GettingHerePage lang="en" />,
 });

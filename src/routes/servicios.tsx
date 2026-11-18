@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ServicesPage } from "@/components/site/pages";
-import { pageHead } from "@/content/site-data";
+import { pageHead } from "@/content/i18n";
 
 export const Route = createFileRoute("/servicios")({
-  head: () => pageHead("es", "services", "Servicios | Cabanaconde Backpackers", "Desayuno, agua caliente, Wi-Fi, mochilas y ducha gratis para trekkers, transporte a Cruz del Cóndor."),
+  head: () => pageHead("es", "services"),
   component: () => <ServicesPage lang="es" />,
 });

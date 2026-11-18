@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -11,23 +12,33 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { getDict } from "../content/i18n";
+import { localeFromPathname, type Locale } from "../content/locale";
+import { PATHS } from "../content/site-data";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
+/** Idioma de la página actual, deducido de la URL (/en/... → inglés). */
+function useLocale(): Locale {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  return localeFromPathname(pathname);
+}
+
 function NotFoundComponent() {
+  const locale = useLocale();
+  const text = getDict(locale).errors.notFound;
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
-        </p>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">{text.heading}</h2>
+        <p className="mt-2 text-sm text-muted-foreground">{text.body}</p>
         <div className="mt-6">
           <Link
-            to="/"
+            to={PATHS.home[locale]}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Go home
+            {text.goHome}
           </Link>
         </div>
       </div>
@@ -38,6 +49,9 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
+  const locale = useLocale();
+  const text = getDict(locale).errors.boundary;
+
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
@@ -45,12 +59,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
-        </p>
+        <h1 className="text-xl font-semibold tracking-tight text-foreground">{text.heading}</h1>
+        <p className="mt-2 text-sm text-muted-foreground">{text.body}</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
             onClick={() => {
@@ -59,13 +69,13 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Try again
+            {text.retry}
           </button>
           <a
-            href="/"
+            href={PATHS.home[locale]}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
-            Go home
+            {text.goHome}
           </a>
         </div>
       </div>
@@ -81,14 +91,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Cabanaconde Backpackers" },
       { name: "description", content: "Hostal en la Plaza de Armas de Cabanaconde" },
       { name: "author", content: "Lovable" },
-      
+
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;600&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;600&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
@@ -103,8 +116,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const locale = useLocale();
+
   return (
-    <html lang="es">
+    <html lang={getDict(locale).htmlLang}>
       <head>
         <HeadContent />
       </head>
