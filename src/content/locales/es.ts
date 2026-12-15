@@ -16,7 +16,7 @@ export const es = {
     home: {
       title: "Cabanaconde Backpackers | Hostal en la Plaza de Armas, Colca",
       description:
-        "Hostal en la Plaza de Armas de Cabanaconde. Desayuno incluido, mochilas gratis y transporte a Cruz del Cóndor. Reserva por WhatsApp.",
+        "Hostal en la Plaza de Armas de Cabanaconde. Desayuno incluido en las habitaciones matrimonial y doble, mochilas gratis y transporte a Cruz del Cóndor. Reserva por WhatsApp.",
     },
     rooms: {
       title: "Habitaciones y tarifas | Cabanaconde Backpackers",
@@ -42,6 +42,11 @@ export const es = {
       title: "Reservar y contacto | Cabanaconde Backpackers",
       description: "Reserva por WhatsApp al +51 901 929 226. Políticas y preguntas frecuentes.",
     },
+    gallery: {
+      title: "Galería de fotos de Cabanaconde y el Colca | Cabanaconde Backpackers",
+      description:
+        "Fotos de Cabanaconde, la Plaza de Armas, el Museo Juanita, el Oasis de Sangalle y los miradores del Cañón del Colca.",
+    },
   },
 
   nav: {
@@ -53,6 +58,7 @@ export const es = {
     services: "Servicios",
     colca: "Colca",
     gettingHere: "Cómo llegar",
+    gallery: "Galería",
     book: "Reservar y contacto",
     bookShort: "Reservar",
   },
@@ -94,14 +100,14 @@ export const es = {
     titleAccent: "Plaza de Armas",
     titleAfter: ".",
     subtitle:
-      "Siete habitaciones sencillas, desayuno incluido en una terraza con vista a las montañas y todo lo que necesitas antes y después del cañón.",
+      "Siete habitaciones sencillas, desayuno incluido en las habitaciones matrimonial y doble, y todo lo que necesitas antes y después del cañón.",
     quickFacts: {
       aria: "Datos rápidos",
       from: "Desde",
       fromValue: `S/ ${MIN_PRICE}`,
       checkIn: "Check-in",
       checkOut: "Check-out",
-      breakfast: "Desayuno",
+      breakfast: "Desayuno en matrimonial y doble",
       breakfastValue: "Incluido",
     },
     trek: {
@@ -184,11 +190,11 @@ export const es = {
     },
     groups: [
       {
-        title: "Incluido con tu estadía",
+        title: "En tu estadía",
         items: [
           {
             name: "Desayuno",
-            body: "Panqueques de plátano o huevos revueltos, en la terraza.",
+            body: "Panqueques de plátano o huevos revueltos, en la terraza. En las habitaciones matrimonial y doble.",
           },
           { name: "Agua caliente", body: "Disponible." },
           { name: "Wi-Fi", body: "Disponible." },

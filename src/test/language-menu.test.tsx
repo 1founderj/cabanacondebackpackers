@@ -47,9 +47,7 @@ describe("LanguageMenu", () => {
     const items = within(menu).getAllByRole("menuitem");
     const names = items.map((item) => item.getAttribute("aria-label"));
 
-    expect(names).toEqual(["Español", "English"]);
-    // El portugués existe en LOCALES pero aún no está traducido: no se ofrece.
-    expect(names).not.toContain("Português");
+    expect(names).toEqual(["Español", "English", "Português", "Deutsch", "Français"]);
   });
 
   it("enlaza a la misma página en el otro idioma", async () => {

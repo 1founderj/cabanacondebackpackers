@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ColcaRouteImport } from './routes/colca'
 import { Route as ComoLlegarRouteImport } from './routes/como-llegar'
+import { Route as GaleriaRouteImport } from './routes/galeria'
 import { Route as HabitacionesRouteImport } from './routes/habitaciones'
 import { Route as ReservarRouteImport } from './routes/reservar'
 import { Route as ServiciosRouteImport } from './routes/servicios'
@@ -19,11 +20,13 @@ import { Route as DeIndexRouteImport } from './routes/de/index'
 import { Route as DeAnreiseRouteImport } from './routes/de/anreise'
 import { Route as DeBuchenRouteImport } from './routes/de/buchen'
 import { Route as DeColcaRouteImport } from './routes/de/colca'
+import { Route as DeGalerieRouteImport } from './routes/de/galerie'
 import { Route as DeLeistungenRouteImport } from './routes/de/leistungen'
 import { Route as DeZimmerRouteImport } from './routes/de/zimmer'
 import { Route as EnIndexRouteImport } from './routes/en/index'
 import { Route as EnBookRouteImport } from './routes/en/book'
 import { Route as EnColcaRouteImport } from './routes/en/colca'
+import { Route as EnGalleryRouteImport } from './routes/en/gallery'
 import { Route as EnGettingHereRouteImport } from './routes/en/getting-here'
 import { Route as EnRoomsRouteImport } from './routes/en/rooms'
 import { Route as EnServicesRouteImport } from './routes/en/services'
@@ -31,11 +34,13 @@ import { Route as FrIndexRouteImport } from './routes/fr/index'
 import { Route as FrChambresRouteImport } from './routes/fr/chambres'
 import { Route as FrColcaRouteImport } from './routes/fr/colca'
 import { Route as FrCommentVenirRouteImport } from './routes/fr/comment-venir'
+import { Route as FrGalerieRouteImport } from './routes/fr/galerie'
 import { Route as FrReserverRouteImport } from './routes/fr/reserver'
 import { Route as FrServicesRouteImport } from './routes/fr/services'
 import { Route as PtIndexRouteImport } from './routes/pt/index'
 import { Route as PtColcaRouteImport } from './routes/pt/colca'
 import { Route as PtComoChegarRouteImport } from './routes/pt/como-chegar'
+import { Route as PtGaleriaRouteImport } from './routes/pt/galeria'
 import { Route as PtQuartosRouteImport } from './routes/pt/quartos'
 import { Route as PtReservarRouteImport } from './routes/pt/reservar'
 import { Route as PtServicosRouteImport } from './routes/pt/servicos'
@@ -53,6 +58,11 @@ const ColcaRoute = ColcaRouteImport.update({
 const ComoLlegarRoute = ComoLlegarRouteImport.update({
   id: '/como-llegar',
   path: '/como-llegar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GaleriaRoute = GaleriaRouteImport.update({
+  id: '/galeria',
+  path: '/galeria',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HabitacionesRoute = HabitacionesRouteImport.update({
@@ -90,6 +100,11 @@ const DeColcaRoute = DeColcaRouteImport.update({
   path: '/de/colca',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DeGalerieRoute = DeGalerieRouteImport.update({
+  id: '/de/galerie',
+  path: '/de/galerie',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DeLeistungenRoute = DeLeistungenRouteImport.update({
   id: '/de/leistungen',
   path: '/de/leistungen',
@@ -113,6 +128,11 @@ const EnBookRoute = EnBookRouteImport.update({
 const EnColcaRoute = EnColcaRouteImport.update({
   id: '/en/colca',
   path: '/en/colca',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnGalleryRoute = EnGalleryRouteImport.update({
+  id: '/en/gallery',
+  path: '/en/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnGettingHereRoute = EnGettingHereRouteImport.update({
@@ -150,6 +170,11 @@ const FrCommentVenirRoute = FrCommentVenirRouteImport.update({
   path: '/fr/comment-venir',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FrGalerieRoute = FrGalerieRouteImport.update({
+  id: '/fr/galerie',
+  path: '/fr/galerie',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FrReserverRoute = FrReserverRouteImport.update({
   id: '/fr/reserver',
   path: '/fr/reserver',
@@ -175,6 +200,11 @@ const PtComoChegarRoute = PtComoChegarRouteImport.update({
   path: '/pt/como-chegar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PtGaleriaRoute = PtGaleriaRouteImport.update({
+  id: '/pt/galeria',
+  path: '/pt/galeria',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PtQuartosRoute = PtQuartosRouteImport.update({
   id: '/pt/quartos',
   path: '/pt/quartos',
@@ -195,26 +225,31 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/colca': typeof ColcaRoute
   '/como-llegar': typeof ComoLlegarRoute
+  '/galeria': typeof GaleriaRoute
   '/habitaciones': typeof HabitacionesRoute
   '/reservar': typeof ReservarRoute
   '/servicios': typeof ServiciosRoute
   '/de/anreise': typeof DeAnreiseRoute
   '/de/buchen': typeof DeBuchenRoute
   '/de/colca': typeof DeColcaRoute
+  '/de/galerie': typeof DeGalerieRoute
   '/de/leistungen': typeof DeLeistungenRoute
   '/de/zimmer': typeof DeZimmerRoute
   '/en/book': typeof EnBookRoute
   '/en/colca': typeof EnColcaRoute
+  '/en/gallery': typeof EnGalleryRoute
   '/en/getting-here': typeof EnGettingHereRoute
   '/en/rooms': typeof EnRoomsRoute
   '/en/services': typeof EnServicesRoute
   '/fr/chambres': typeof FrChambresRoute
   '/fr/colca': typeof FrColcaRoute
   '/fr/comment-venir': typeof FrCommentVenirRoute
+  '/fr/galerie': typeof FrGalerieRoute
   '/fr/reserver': typeof FrReserverRoute
   '/fr/services': typeof FrServicesRoute
   '/pt/colca': typeof PtColcaRoute
   '/pt/como-chegar': typeof PtComoChegarRoute
+  '/pt/galeria': typeof PtGaleriaRoute
   '/pt/quartos': typeof PtQuartosRoute
   '/pt/reservar': typeof PtReservarRoute
   '/pt/servicos': typeof PtServicosRoute
@@ -227,26 +262,31 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/colca': typeof ColcaRoute
   '/como-llegar': typeof ComoLlegarRoute
+  '/galeria': typeof GaleriaRoute
   '/habitaciones': typeof HabitacionesRoute
   '/reservar': typeof ReservarRoute
   '/servicios': typeof ServiciosRoute
   '/de/anreise': typeof DeAnreiseRoute
   '/de/buchen': typeof DeBuchenRoute
   '/de/colca': typeof DeColcaRoute
+  '/de/galerie': typeof DeGalerieRoute
   '/de/leistungen': typeof DeLeistungenRoute
   '/de/zimmer': typeof DeZimmerRoute
   '/en/book': typeof EnBookRoute
   '/en/colca': typeof EnColcaRoute
+  '/en/gallery': typeof EnGalleryRoute
   '/en/getting-here': typeof EnGettingHereRoute
   '/en/rooms': typeof EnRoomsRoute
   '/en/services': typeof EnServicesRoute
   '/fr/chambres': typeof FrChambresRoute
   '/fr/colca': typeof FrColcaRoute
   '/fr/comment-venir': typeof FrCommentVenirRoute
+  '/fr/galerie': typeof FrGalerieRoute
   '/fr/reserver': typeof FrReserverRoute
   '/fr/services': typeof FrServicesRoute
   '/pt/colca': typeof PtColcaRoute
   '/pt/como-chegar': typeof PtComoChegarRoute
+  '/pt/galeria': typeof PtGaleriaRoute
   '/pt/quartos': typeof PtQuartosRoute
   '/pt/reservar': typeof PtReservarRoute
   '/pt/servicos': typeof PtServicosRoute
@@ -260,26 +300,31 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/colca': typeof ColcaRoute
   '/como-llegar': typeof ComoLlegarRoute
+  '/galeria': typeof GaleriaRoute
   '/habitaciones': typeof HabitacionesRoute
   '/reservar': typeof ReservarRoute
   '/servicios': typeof ServiciosRoute
   '/de/anreise': typeof DeAnreiseRoute
   '/de/buchen': typeof DeBuchenRoute
   '/de/colca': typeof DeColcaRoute
+  '/de/galerie': typeof DeGalerieRoute
   '/de/leistungen': typeof DeLeistungenRoute
   '/de/zimmer': typeof DeZimmerRoute
   '/en/book': typeof EnBookRoute
   '/en/colca': typeof EnColcaRoute
+  '/en/gallery': typeof EnGalleryRoute
   '/en/getting-here': typeof EnGettingHereRoute
   '/en/rooms': typeof EnRoomsRoute
   '/en/services': typeof EnServicesRoute
   '/fr/chambres': typeof FrChambresRoute
   '/fr/colca': typeof FrColcaRoute
   '/fr/comment-venir': typeof FrCommentVenirRoute
+  '/fr/galerie': typeof FrGalerieRoute
   '/fr/reserver': typeof FrReserverRoute
   '/fr/services': typeof FrServicesRoute
   '/pt/colca': typeof PtColcaRoute
   '/pt/como-chegar': typeof PtComoChegarRoute
+  '/pt/galeria': typeof PtGaleriaRoute
   '/pt/quartos': typeof PtQuartosRoute
   '/pt/reservar': typeof PtReservarRoute
   '/pt/servicos': typeof PtServicosRoute
@@ -294,26 +339,31 @@ export interface FileRouteTypes {
     | '/'
     | '/colca'
     | '/como-llegar'
+    | '/galeria'
     | '/habitaciones'
     | '/reservar'
     | '/servicios'
     | '/de/anreise'
     | '/de/buchen'
     | '/de/colca'
+    | '/de/galerie'
     | '/de/leistungen'
     | '/de/zimmer'
     | '/en/book'
     | '/en/colca'
+    | '/en/gallery'
     | '/en/getting-here'
     | '/en/rooms'
     | '/en/services'
     | '/fr/chambres'
     | '/fr/colca'
     | '/fr/comment-venir'
+    | '/fr/galerie'
     | '/fr/reserver'
     | '/fr/services'
     | '/pt/colca'
     | '/pt/como-chegar'
+    | '/pt/galeria'
     | '/pt/quartos'
     | '/pt/reservar'
     | '/pt/servicos'
@@ -326,26 +376,31 @@ export interface FileRouteTypes {
     | '/'
     | '/colca'
     | '/como-llegar'
+    | '/galeria'
     | '/habitaciones'
     | '/reservar'
     | '/servicios'
     | '/de/anreise'
     | '/de/buchen'
     | '/de/colca'
+    | '/de/galerie'
     | '/de/leistungen'
     | '/de/zimmer'
     | '/en/book'
     | '/en/colca'
+    | '/en/gallery'
     | '/en/getting-here'
     | '/en/rooms'
     | '/en/services'
     | '/fr/chambres'
     | '/fr/colca'
     | '/fr/comment-venir'
+    | '/fr/galerie'
     | '/fr/reserver'
     | '/fr/services'
     | '/pt/colca'
     | '/pt/como-chegar'
+    | '/pt/galeria'
     | '/pt/quartos'
     | '/pt/reservar'
     | '/pt/servicos'
@@ -358,26 +413,31 @@ export interface FileRouteTypes {
     | '/'
     | '/colca'
     | '/como-llegar'
+    | '/galeria'
     | '/habitaciones'
     | '/reservar'
     | '/servicios'
     | '/de/anreise'
     | '/de/buchen'
     | '/de/colca'
+    | '/de/galerie'
     | '/de/leistungen'
     | '/de/zimmer'
     | '/en/book'
     | '/en/colca'
+    | '/en/gallery'
     | '/en/getting-here'
     | '/en/rooms'
     | '/en/services'
     | '/fr/chambres'
     | '/fr/colca'
     | '/fr/comment-venir'
+    | '/fr/galerie'
     | '/fr/reserver'
     | '/fr/services'
     | '/pt/colca'
     | '/pt/como-chegar'
+    | '/pt/galeria'
     | '/pt/quartos'
     | '/pt/reservar'
     | '/pt/servicos'
@@ -391,26 +451,31 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ColcaRoute: typeof ColcaRoute
   ComoLlegarRoute: typeof ComoLlegarRoute
+  GaleriaRoute: typeof GaleriaRoute
   HabitacionesRoute: typeof HabitacionesRoute
   ReservarRoute: typeof ReservarRoute
   ServiciosRoute: typeof ServiciosRoute
   DeAnreiseRoute: typeof DeAnreiseRoute
   DeBuchenRoute: typeof DeBuchenRoute
   DeColcaRoute: typeof DeColcaRoute
+  DeGalerieRoute: typeof DeGalerieRoute
   DeLeistungenRoute: typeof DeLeistungenRoute
   DeZimmerRoute: typeof DeZimmerRoute
   EnBookRoute: typeof EnBookRoute
   EnColcaRoute: typeof EnColcaRoute
+  EnGalleryRoute: typeof EnGalleryRoute
   EnGettingHereRoute: typeof EnGettingHereRoute
   EnRoomsRoute: typeof EnRoomsRoute
   EnServicesRoute: typeof EnServicesRoute
   FrChambresRoute: typeof FrChambresRoute
   FrColcaRoute: typeof FrColcaRoute
   FrCommentVenirRoute: typeof FrCommentVenirRoute
+  FrGalerieRoute: typeof FrGalerieRoute
   FrReserverRoute: typeof FrReserverRoute
   FrServicesRoute: typeof FrServicesRoute
   PtColcaRoute: typeof PtColcaRoute
   PtComoChegarRoute: typeof PtComoChegarRoute
+  PtGaleriaRoute: typeof PtGaleriaRoute
   PtQuartosRoute: typeof PtQuartosRoute
   PtReservarRoute: typeof PtReservarRoute
   PtServicosRoute: typeof PtServicosRoute
@@ -441,6 +506,13 @@ declare module '@tanstack/react-router' {
       path: '/como-llegar'
       fullPath: '/como-llegar'
       preLoaderRoute: typeof ComoLlegarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/galeria': {
+      id: '/galeria'
+      path: '/galeria'
+      fullPath: '/galeria'
+      preLoaderRoute: typeof GaleriaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/habitaciones': {
@@ -492,6 +564,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeColcaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/de/galerie': {
+      id: '/de/galerie'
+      path: '/de/galerie'
+      fullPath: '/de/galerie'
+      preLoaderRoute: typeof DeGalerieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/de/leistungen': {
       id: '/de/leistungen'
       path: '/de/leistungen'
@@ -525,6 +604,13 @@ declare module '@tanstack/react-router' {
       path: '/en/colca'
       fullPath: '/en/colca'
       preLoaderRoute: typeof EnColcaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/gallery': {
+      id: '/en/gallery'
+      path: '/en/gallery'
+      fullPath: '/en/gallery'
+      preLoaderRoute: typeof EnGalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/getting-here': {
@@ -576,6 +662,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FrCommentVenirRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fr/galerie': {
+      id: '/fr/galerie'
+      path: '/fr/galerie'
+      fullPath: '/fr/galerie'
+      preLoaderRoute: typeof FrGalerieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fr/reserver': {
       id: '/fr/reserver'
       path: '/fr/reserver'
@@ -611,6 +704,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PtComoChegarRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pt/galeria': {
+      id: '/pt/galeria'
+      path: '/pt/galeria'
+      fullPath: '/pt/galeria'
+      preLoaderRoute: typeof PtGaleriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pt/quartos': {
       id: '/pt/quartos'
       path: '/pt/quartos'
@@ -639,26 +739,31 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ColcaRoute: ColcaRoute,
   ComoLlegarRoute: ComoLlegarRoute,
+  GaleriaRoute: GaleriaRoute,
   HabitacionesRoute: HabitacionesRoute,
   ReservarRoute: ReservarRoute,
   ServiciosRoute: ServiciosRoute,
   DeAnreiseRoute: DeAnreiseRoute,
   DeBuchenRoute: DeBuchenRoute,
   DeColcaRoute: DeColcaRoute,
+  DeGalerieRoute: DeGalerieRoute,
   DeLeistungenRoute: DeLeistungenRoute,
   DeZimmerRoute: DeZimmerRoute,
   EnBookRoute: EnBookRoute,
   EnColcaRoute: EnColcaRoute,
+  EnGalleryRoute: EnGalleryRoute,
   EnGettingHereRoute: EnGettingHereRoute,
   EnRoomsRoute: EnRoomsRoute,
   EnServicesRoute: EnServicesRoute,
   FrChambresRoute: FrChambresRoute,
   FrColcaRoute: FrColcaRoute,
   FrCommentVenirRoute: FrCommentVenirRoute,
+  FrGalerieRoute: FrGalerieRoute,
   FrReserverRoute: FrReserverRoute,
   FrServicesRoute: FrServicesRoute,
   PtColcaRoute: PtColcaRoute,
   PtComoChegarRoute: PtComoChegarRoute,
+  PtGaleriaRoute: PtGaleriaRoute,
   PtQuartosRoute: PtQuartosRoute,
   PtReservarRoute: PtReservarRoute,
   PtServicosRoute: PtServicosRoute,

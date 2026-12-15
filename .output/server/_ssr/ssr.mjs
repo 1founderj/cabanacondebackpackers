@@ -73,17 +73,25 @@ function consumeLastCapturedError() {
 var LOCALES = [
 	"es",
 	"en",
-	"pt"
+	"pt",
+	"de",
+	"fr"
 ];
 /**
 * Idiomas 100 % traducidos. Solo estos se ofrecen en el selector de idioma y en
 * `hreflang`. Los demás existen (rutas y diccionario) pero se sirven con
 * `noindex` para poder revisarlos en local sin publicarlos.
 *
-* Cuando el traductor termine `locales/pt.ts`, añade "pt" aquí: es el único
-* cambio necesario para publicar el idioma.
+* Hoy están los cinco completos. Para añadir uno nuevo, termínalo primero y
+* luego agrégalo aquí: es el único cambio necesario para publicarlo.
 */
-var TRANSLATED_LOCALES = ["es", "en"];
+var TRANSLATED_LOCALES = [
+	"es",
+	"en",
+	"pt",
+	"de",
+	"fr"
+];
 function isTranslated(locale) {
 	return TRANSLATED_LOCALES.includes(locale);
 }
@@ -93,7 +101,9 @@ var PUBLIC_LOCALES = LOCALES.filter(isTranslated);
 var DATE_LOCALES = {
 	es: "es-PE",
 	en: "en-GB",
-	pt: "pt-BR"
+	pt: "pt-BR",
+	de: "de-DE",
+	fr: "fr-FR"
 };
 function isLocale(value) {
 	return LOCALES.includes(value);
@@ -127,6 +137,22 @@ var TEXT = {
 		body: "Algo falhou do nosso lado. Tente atualizar ou volte ao início.",
 		retry: "Tentar novamente",
 		home: "Ir ao início"
+	},
+	de: {
+		lang: "de",
+		title: "Diese Seite wurde nicht geladen",
+		heading: "Diese Seite wurde nicht geladen",
+		body: "Auf unserer Seite ist etwas schiefgelaufen. Versuchen Sie, die Seite neu zu laden, oder kehren Sie zur Startseite zurück.",
+		retry: "Erneut versuchen",
+		home: "Zur Startseite"
+	},
+	fr: {
+		lang: "fr",
+		title: "Cette page n'a pas chargé",
+		heading: "Cette page n'a pas chargé",
+		body: "Une erreur s'est produite de notre côté. Essayez d'actualiser ou retournez à l'accueil.",
+		retry: "Réessayer",
+		home: "Retour à l'accueil"
 	}
 };
 function renderErrorPage(locale = "es") {
@@ -169,7 +195,7 @@ function requestLocale(request) {
 }
 var serverEntryPromise;
 async function getServerEntry() {
-	if (!serverEntryPromise) serverEntryPromise = import("./server-DhVCyLVI.mjs").then((m) => m.default ?? m);
+	if (!serverEntryPromise) serverEntryPromise = import("./server-C9nNxVK2.mjs").then((m) => m.default ?? m);
 	return serverEntryPromise;
 }
 async function normalizeCatastrophicSsrResponse(response, locale) {

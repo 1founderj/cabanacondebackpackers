@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cabanaconde Backpackers">
+  <rect width="64" height="64" rx="14" fill="#b6532a"/>
+  <circle cx="45" cy="18" r="7" fill="#f2d39b"/>
+  <path d="M7 46 23 25l11 15 9-13 14 19Z" fill="#f8f1e7"/>
+  <path d="M7 49c10-6 22-6 32-2 6 2 11 2 18 0v8H7Z" fill="#1d1814"/>
+</svg>

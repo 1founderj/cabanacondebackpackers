@@ -13,7 +13,7 @@ export const fr: Dict = {
     home: {
       title: "Cabanaconde Backpackers | Auberge sur la Plaza de Armas, Colca",
       description:
-        "Auberge sur la Plaza de Armas de Cabanaconde. Petit-déjeuner inclus, bagagerie gratuite et transport à Cruz del Cóndor. Réservez par WhatsApp.",
+        "Auberge sur la Plaza de Armas de Cabanaconde. Petit-déjeuner inclus dans les chambres lit double et twin, bagagerie gratuite et transport à Cruz del Cóndor. Réservez par WhatsApp.",
     },
     rooms: {
       title: "Chambres et tarifs | Cabanaconde Backpackers",
@@ -21,7 +21,7 @@ export const fr: Dict = {
         "Chambres lit double, twin et individuelle avec salle de bain partagée à Cabanaconde. Tarifs par WhatsApp.",
     },
     services: {
-      title: "Services | Cabanaconde Backpackers",
+      title: "Services de l'auberge | Cabanaconde Backpackers",
       description:
         "Petit-déjeuner, eau chaude, Wi-Fi, bagagerie et douche gratuites pour les randonneurs, transport à Cruz del Cóndor.",
     },
@@ -39,6 +39,11 @@ export const fr: Dict = {
       title: "Réserver et contact | Cabanaconde Backpackers",
       description: "Réservez par WhatsApp au +51 901 929 226. Politiques et questions fréquentes.",
     },
+    gallery: {
+      title: "Galerie photo de Cabanaconde et du canyon de Colca | Cabanaconde Backpackers",
+      description:
+        "Photos de Cabanaconde, de la Plaza de Armas, du musée Juanita, de l'oasis de Sangalle et des belvédères du canyon de Colca.",
+    },
   },
 
   nav: {
@@ -50,6 +55,7 @@ export const fr: Dict = {
     services: "Services",
     colca: "Colca",
     gettingHere: "Comment venir",
+    gallery: "Galerie",
     book: "Réserver et contact",
     bookShort: "Réserver",
   },
@@ -90,14 +96,14 @@ export const fr: Dict = {
     titleAccent: "Plaza de Armas",
     titleAfter: ".",
     subtitle:
-      "Sept chambres simples, petit-déjeuner inclus sur une terrasse avec vue sur les montagnes, et tout ce dont vous avez besoin avant et après le canyon.",
+      "Sept chambres simples, petit-déjeuner inclus dans les chambres lit double et twin, et tout ce dont vous avez besoin avant et après le canyon.",
     quickFacts: {
       aria: "Informations rapides",
       from: "À partir de",
       fromValue: `S/ ${MIN_PRICE}`,
       checkIn: "Check-in",
       checkOut: "Check-out",
-      breakfast: "Petit-déjeuner",
+      breakfast: "Petit-déjeuner (lit double/twin)",
       breakfastValue: "Inclus",
     },
     trek: {
@@ -183,11 +189,11 @@ export const fr: Dict = {
     },
     groups: [
       {
-        title: "Inclus avec votre séjour",
+        title: "Pendant votre séjour",
         items: [
           {
             name: "Petit-déjeuner",
-            body: "Crêpes à la banane ou œufs brouillés, sur la terrasse.",
+            body: "Crêpes à la banane ou œufs brouillés, sur la terrasse. Inclus dans les chambres lit double et twin.",
           },
           { name: "Eau chaude", body: "Disponible." },
           { name: "Wi-Fi", body: "Disponible." },

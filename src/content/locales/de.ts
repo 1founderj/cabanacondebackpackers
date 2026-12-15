@@ -13,7 +13,7 @@ export const de: Dict = {
     home: {
       title: "Cabanaconde Backpackers | Hostel an der Plaza de Armas, Colca",
       description:
-        "Hostel an der Plaza de Armas von Cabanaconde. Frühstück inklusive, kostenlose Gepäckaufbewahrung und Transport zur Cruz del Cóndor. Buchung über WhatsApp.",
+        "Hostel an der Plaza de Armas von Cabanaconde. Frühstück inklusive in Doppel- und Zweibettzimmern, kostenlose Gepäckaufbewahrung und Transport zur Cruz del Cóndor. Buchung über WhatsApp.",
     },
     rooms: {
       title: "Zimmer und Preise | Cabanaconde Backpackers",
@@ -38,6 +38,11 @@ export const de: Dict = {
       title: "Buchen und Kontakt | Cabanaconde Backpackers",
       description: "Buchen Sie über WhatsApp unter +51 901 929 226. Richtlinien und FAQ.",
     },
+    gallery: {
+      title: "Fotogalerie Cabanaconde und Colca-Canyon | Cabanaconde Backpackers",
+      description:
+        "Fotos von Cabanaconde, der Plaza de Armas, dem Museo Juanita, der Oase Sangalle und den Aussichtspunkten des Colca-Canyons.",
+    },
   },
 
   nav: {
@@ -49,6 +54,7 @@ export const de: Dict = {
     services: "Leistungen",
     colca: "Colca",
     gettingHere: "Anreise",
+    gallery: "Galerie",
     book: "Buchen und Kontakt",
     bookShort: "Buchen",
   },
@@ -89,14 +95,14 @@ export const de: Dict = {
     titleAccent: "Plaza de Armas",
     titleAfter: ".",
     subtitle:
-      "Sieben einfache Zimmer, Frühstück inklusive auf einer Terrasse mit Bergblick und alles, was Sie vor und nach dem Canyon brauchen.",
+      "Sieben einfache Zimmer, Frühstück inklusive in den Doppel- und Zweibettzimmern, und alles, was Sie vor und nach dem Canyon brauchen.",
     quickFacts: {
       aria: "Auf einen Blick",
       from: "Ab",
       fromValue: `S/ ${MIN_PRICE}`,
       checkIn: "Check-in",
       checkOut: "Check-out",
-      breakfast: "Frühstück",
+      breakfast: "Frühstück Doppel/Zweibett",
       breakfastValue: "Inklusive",
     },
     trek: {
@@ -182,11 +188,11 @@ export const de: Dict = {
     },
     groups: [
       {
-        title: "Inklusive bei Ihrem Aufenthalt",
+        title: "Während Ihres Aufenthalts",
         items: [
           {
             name: "Frühstück",
-            body: "Bananenpfannkuchen oder Rührei, auf der Terrasse.",
+            body: "Bananenpfannkuchen oder Rührei, auf der Terrasse. Inklusive in Doppel- und Zweibettzimmern.",
           },
           { name: "Warmwasser", body: "Verfügbar." },
           { name: "WLAN", body: "Verfügbar." },

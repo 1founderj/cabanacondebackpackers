@@ -16,7 +16,7 @@ export const pt: Dict = {
     home: {
       title: "Cabanaconde Backpackers | Hostel na Plaza de Armas, Colca",
       description:
-        "Hostel na Plaza de Armas de Cabanaconde. Café da manhã incluso, armazenamento de mochilas grátis e transporte para Cruz del Cóndor. Reserve pelo WhatsApp.",
+        "Hostel na Plaza de Armas de Cabanaconde. Café da manhã incluso nos quartos de casal e duplo, armazenamento de mochilas grátis e transporte para Cruz del Cóndor. Reserve pelo WhatsApp.",
     },
     rooms: {
       title: "Quartos e tarifas | Cabanaconde Backpackers",
@@ -42,6 +42,11 @@ export const pt: Dict = {
       title: "Reservar e contato | Cabanaconde Backpackers",
       description: "Reserve pelo WhatsApp no +51 901 929 226. Políticas e perguntas frequentes.",
     },
+    gallery: {
+      title: "Galeria de fotos de Cabanaconde e do Colca | Cabanaconde Backpackers",
+      description:
+        "Fotos de Cabanaconde, da Plaza de Armas, do Museu Juanita, do Oásis de Sangalle e dos mirantes do Cânion do Colca.",
+    },
   },
 
   nav: {
@@ -53,6 +58,7 @@ export const pt: Dict = {
     services: "Serviços",
     colca: "Colca",
     gettingHere: "Como chegar",
+    gallery: "Galeria",
     book: "Reservar e contato",
     bookShort: "Reservar",
   },
@@ -93,14 +99,14 @@ export const pt: Dict = {
     titleAccent: "Plaza de Armas",
     titleAfter: ".",
     subtitle:
-      "Sete quartos simples, café da manhã incluso em um terraço com vista para as montanhas e tudo o que você precisa antes e depois do cânion.",
+      "Sete quartos simples, café da manhã incluso nos quartos de casal e duplo, e tudo o que você precisa antes e depois do cânion.",
     quickFacts: {
       aria: "Informações rápidas",
       from: "A partir de",
       fromValue: `S/ ${MIN_PRICE}`,
       checkIn: "Check-in",
       checkOut: "Check-out",
-      breakfast: "Café da manhã",
+      breakfast: "Café da manhã em casal e duplo",
       breakfastValue: "Incluso",
     },
     trek: {
@@ -182,11 +188,11 @@ export const pt: Dict = {
     },
     groups: [
       {
-        title: "Incluso com sua estadia",
+        title: "Na sua estadia",
         items: [
           {
             name: "Café da manhã",
-            body: "Panquecas de banana ou ovos mexidos, no terraço.",
+            body: "Panquecas de banana ou ovos mexidos, no terraço. Incluso nos quartos de casal e duplo.",
           },
           { name: "Água quente", body: "Disponível." },
           { name: "Wi-Fi", body: "Disponível." },

@@ -8,6 +8,9 @@ export { DEFAULT_LOCALE, LOCALES, type Locale } from "./locale";
 
 export const LAST_UPDATED = "2026-10-30";
 
+/** Dominio público del hostal, usado para las URLs absolutas de Open Graph. */
+export const SITE_URL = "https://www.cabanacondebackpackers.com";
+
 export const BUSINESS = {
   name: "Cabanaconde Backpackers",
   descriptor: "Plaza de Armas",
@@ -98,6 +101,13 @@ export const PATHS = {
     pt: "/pt/reservar",
     de: "/de/buchen",
     fr: "/fr/reserver",
+  },
+  gallery: {
+    es: "/galeria",
+    en: "/en/gallery",
+    pt: "/pt/galeria",
+    de: "/de/galerie",
+    fr: "/fr/galerie",
   },
 } satisfies Record<string, Record<Locale, string>>;
 

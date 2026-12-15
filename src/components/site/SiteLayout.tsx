@@ -7,7 +7,7 @@ import { LanguageMenu } from "./LanguageMenu";
 import { PhoneLink, WhatsAppIcon } from "./ui";
 
 /** Páginas del menú principal; la etiqueta visible sale de t.nav. */
-const NAV: PageKey[] = ["rooms", "services", "colca", "gettingHere"];
+const NAV: PageKey[] = ["rooms", "services", "colca", "gettingHere", "gallery"];
 const NAV_WITH_BOOK: PageKey[] = [...NAV, "book"];
 
 export function SiteLayout({
@@ -35,9 +35,9 @@ export function SiteLayout({
         >
           <Link
             to={PATHS.home[lang]}
-            className="flex flex-col leading-none min-h-[44px] justify-center"
+            className="site-brand flex min-w-0 flex-col leading-none min-h-[44px] justify-center"
           >
-            <span className="font-display font-bold text-lg md:text-xl tracking-tight">
+            <span className="site-brand-name font-display font-bold text-lg md:text-xl tracking-tight">
               {BUSINESS.name}
             </span>
             <span className="text-[0.7rem] uppercase tracking-[0.18em] text-primary font-semibold mt-1">
@@ -45,7 +45,7 @@ export function SiteLayout({
             </span>
           </Link>
 
-          <nav aria-label={t.nav.main} className="hidden lg:flex items-center gap-7">
+          <nav aria-label={t.nav.main} className="hidden xl:flex items-center gap-5">
             {NAV.map((key) => (
               <Link
                 key={key}
@@ -62,7 +62,7 @@ export function SiteLayout({
             </a>
           </nav>
 
-          <div className="flex lg:hidden items-center gap-2">
+          <div className="flex xl:hidden items-center gap-2">
             <LanguageMenu locale={lang} page={page} />
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger
@@ -123,7 +123,7 @@ export function SiteLayout({
 function Footer({ lang }: { lang: Locale }) {
   const t = getDict(lang);
   return (
-    <footer className="section-dark">
+    <footer className="section-dark pb-[4.75rem] lg:pb-0">
       <div className="container-wide py-14 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-2">
           <p className="font-display text-2xl font-bold">{BUSINESS.fullName}</p>

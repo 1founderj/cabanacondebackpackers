@@ -14,7 +14,7 @@ export const en: Dict = {
     home: {
       title: "Cabanaconde Backpackers | Hostel on the Plaza de Armas, Colca",
       description:
-        "Hostel on Cabanaconde's Plaza de Armas. Breakfast included, free backpack storage, transport to Cruz del Cóndor. Book on WhatsApp.",
+        "Hostel on Cabanaconde's Plaza de Armas. Breakfast included in double bed and twin rooms, free backpack storage, transport to Cruz del Cóndor. Book on WhatsApp.",
     },
     rooms: {
       title: "Rooms and rates | Cabanaconde Backpackers",
@@ -39,6 +39,11 @@ export const en: Dict = {
       title: "Book and contact | Cabanaconde Backpackers",
       description: "Book on WhatsApp at +51 901 929 226. Policies and FAQ.",
     },
+    gallery: {
+      title: "Photo gallery of Cabanaconde and the Colca Canyon | Cabanaconde Backpackers",
+      description:
+        "Photos of Cabanaconde, the Plaza de Armas, the Juanita Museum, Sangalle Oasis and the viewpoints of Colca Canyon.",
+    },
   },
 
   nav: {
@@ -50,6 +55,7 @@ export const en: Dict = {
     services: "Services",
     colca: "Colca",
     gettingHere: "Getting here",
+    gallery: "Gallery",
     book: "Book & contact",
     bookShort: "Book",
   },
@@ -91,14 +97,14 @@ export const en: Dict = {
     titleAccent: "Plaza de Armas",
     titleAfter: ".",
     subtitle:
-      "Seven simple rooms, breakfast included on a terrace with mountain views, and everything you need before and after the canyon.",
+      "Seven simple rooms, breakfast included in the double bed and twin rooms, and everything you need before and after the canyon.",
     quickFacts: {
       aria: "Quick facts",
       from: "From",
       fromValue: `S/ ${MIN_PRICE}`,
       checkIn: "Check-in",
       checkOut: "Check-out",
-      breakfast: "Breakfast",
+      breakfast: "Breakfast in double bed and twin rooms",
       breakfastValue: "Included",
     },
     trek: {
@@ -184,11 +190,11 @@ export const en: Dict = {
     },
     groups: [
       {
-        title: "Included with your stay",
+        title: "During your stay",
         items: [
           {
             name: "Breakfast",
-            body: "Banana pancakes or scrambled eggs, on the terrace.",
+            body: "Banana pancakes or scrambled eggs, on the terrace. Included in double bed and twin rooms.",
           },
           { name: "Hot water", body: "Available." },
           { name: "Wi-Fi", body: "Available." },

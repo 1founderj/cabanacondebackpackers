@@ -19,203 +19,434 @@ var public_assets_data_default = {
 	"/1000000737.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19709-LNSSIc1z2y1itDpywfU4nX5Z6/o\"",
-		"mtime": "2026-11-04T22:53:08.140Z",
+		"mtime": "2026-12-15T00:56:20.535Z",
 		"size": 104201,
 		"path": "../public/1000000737.jpg"
 	},
 	"/1000142127.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"338b-X1oMlCMrqyuuP+Fz3ZjGMwvvc/U\"",
-		"mtime": "2026-11-04T22:53:08.139Z",
+		"mtime": "2026-12-15T00:56:20.535Z",
 		"size": 13195,
 		"path": "../public/1000142127.jpg"
-	},
-	"/1000250044.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"59cf-jQAr4/4Yot2OSuiR8dmqfwx0YUQ\"",
-		"mtime": "2026-11-04T22:53:08.140Z",
-		"size": 22991,
-		"path": "../public/1000250044.jpg"
-	},
-	"/robots.txt": {
-		"type": "text/plain; charset=utf-8",
-		"etag": "\"a0-CKGXSIe7TSsqDTmGm/nY1t/o5d0\"",
-		"mtime": "2026-11-04T22:53:08.142Z",
-		"size": 160,
-		"path": "../public/robots.txt"
-	},
-	"/assets/book-DeVj0fhy.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8b-9a7tQOLGa0Rky2v0Iu5k5nsbQ94\"",
-		"mtime": "2026-11-04T22:53:06.398Z",
-		"size": 139,
-		"path": "../public/assets/book-DeVj0fhy.js"
-	},
-	"/assets/colca-Bk3FRJrv.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-ErKenvTBJ7BgTn3acrgpX1pwJv4\"",
-		"mtime": "2026-11-04T22:53:06.398Z",
-		"size": 144,
-		"path": "../public/assets/colca-Bk3FRJrv.js"
-	},
-	"/assets/colca-CbF9cLq8.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-vocONZEf3sI7QEk0Pe8O4fxVafo\"",
-		"mtime": "2026-11-04T22:53:06.398Z",
-		"size": 144,
-		"path": "../public/assets/colca-CbF9cLq8.js"
-	},
-	"/assets/colca-Y4ULWnvK.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-Kv7Z4jSoK4kyYOdLGUlfVIG5JRs\"",
-		"mtime": "2026-11-04T22:53:06.398Z",
-		"size": 144,
-		"path": "../public/assets/colca-Y4ULWnvK.js"
-	},
-	"/assets/como-chegar-DqZKaPW0.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-XvkX03N9QfDDF53n5heQG6qbQZY\"",
-		"mtime": "2026-11-04T22:53:06.398Z",
-		"size": 144,
-		"path": "../public/assets/como-chegar-DqZKaPW0.js"
-	},
-	"/assets/como-llegar-BcdqAGrL.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-SpF+qWD9HBY0MYYsMpfsjqRB38U\"",
-		"mtime": "2026-11-04T22:53:06.399Z",
-		"size": 144,
-		"path": "../public/assets/como-llegar-BcdqAGrL.js"
-	},
-	"/assets/en-BtZ0-Jer.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-mrFqiMxzftGOh8bn5JSRx7S6fqs\"",
-		"mtime": "2026-11-04T22:53:06.399Z",
-		"size": 144,
-		"path": "../public/assets/en-BtZ0-Jer.js"
-	},
-	"/assets/getting-here-Dq7LeAzh.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-8vj2K5bFePKgqRwx2Hh36sT5A9M\"",
-		"mtime": "2026-11-04T22:53:06.399Z",
-		"size": 144,
-		"path": "../public/assets/getting-here-Dq7LeAzh.js"
-	},
-	"/assets/pages-Cy2a5HMc.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"25125-xAkq5AVYSpi9iLgpkJo217hAyk0\"",
-		"mtime": "2026-11-04T22:53:06.400Z",
-		"size": 151845,
-		"path": "../public/assets/pages-Cy2a5HMc.js"
 	},
 	"/1000250042.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6728-ZC2SdpTECMQnFQyPpeA45prZZb8\"",
-		"mtime": "2026-11-04T22:53:08.139Z",
+		"mtime": "2026-12-15T00:56:20.536Z",
 		"size": 26408,
 		"path": "../public/1000250042.jpg"
 	},
-	"/assets/pt-D7KeTsyf.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-ISorjA+xAgob+DRZWry679DdBxM\"",
-		"mtime": "2026-11-04T22:53:06.401Z",
-		"size": 144,
-		"path": "../public/assets/pt-D7KeTsyf.js"
-	},
-	"/assets/quartos-wgdEanJx.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-f+jGuAnWxD+U+P83wBOHsMulqGc\"",
-		"mtime": "2026-11-04T22:53:06.401Z",
-		"size": 144,
-		"path": "../public/assets/quartos-wgdEanJx.js"
-	},
-	"/assets/reservar-DlBxYk0W.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8b-E1EGeN5yNETtTIUY6EmOwktpBEA\"",
-		"mtime": "2026-11-04T22:53:06.402Z",
-		"size": 139,
-		"path": "../public/assets/reservar-DlBxYk0W.js"
-	},
-	"/assets/reservar-DwlWN4cP.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8b-qRY/Yzso6A9yHXQS/VE9lPbcYWA\"",
-		"mtime": "2026-11-04T22:53:06.402Z",
-		"size": 139,
-		"path": "../public/assets/reservar-DwlWN4cP.js"
-	},
-	"/assets/rooms-CCvL9QSo.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-fEfOgEbi3p9aHtGwdI4RVCdAE30\"",
-		"mtime": "2026-11-04T22:53:06.402Z",
-		"size": 144,
-		"path": "../public/assets/rooms-CCvL9QSo.js"
-	},
-	"/assets/routes-LzTQco97.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-KwooZPQvrF4qnJQHFJJ4eTebQ+s\"",
-		"mtime": "2026-11-04T22:53:06.403Z",
-		"size": 144,
-		"path": "../public/assets/routes-LzTQco97.js"
-	},
-	"/assets/habitaciones-Chx8E5pp.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-8C0lucIPgakG9KaeBgRhGxzxd+U\"",
-		"mtime": "2026-11-04T22:53:06.400Z",
-		"size": 144,
-		"path": "../public/assets/habitaciones-Chx8E5pp.js"
-	},
-	"/assets/index-DRB26OrE.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"629a4-6ytz6GOzDtO8IqnMSTPqDFHZOuE\"",
-		"mtime": "2026-11-04T22:53:06.397Z",
-		"size": 403876,
-		"path": "../public/assets/index-DRB26OrE.js"
-	},
-	"/1000266178.jpg": {
+	"/1000250044.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"2d224-VLZ6D1wGbk45RG4TDW2s3UsHci8\"",
-		"mtime": "2026-11-04T22:53:08.142Z",
-		"size": 184868,
-		"path": "../public/1000266178.jpg"
+		"etag": "\"59cf-jQAr4/4Yot2OSuiR8dmqfwx0YUQ\"",
+		"mtime": "2026-12-15T00:56:20.536Z",
+		"size": 22991,
+		"path": "../public/1000250044.jpg"
 	},
 	"/1000266176.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"2e2e9-NQ91i+7/lSqhaqeyLH0AyxL5Y5g\"",
-		"mtime": "2026-11-04T22:53:08.142Z",
+		"mtime": "2026-12-15T00:56:20.537Z",
 		"size": 189161,
 		"path": "../public/1000266176.jpg"
 	},
-	"/assets/services-BoHEE4AH.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-3cxmgk4We7Nml7tzn8xfvHo0YWo\"",
-		"mtime": "2026-11-04T22:53:06.404Z",
-		"size": 144,
-		"path": "../public/assets/services-BoHEE4AH.js"
+	"/1000266178.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"2d224-VLZ6D1wGbk45RG4TDW2s3UsHci8\"",
+		"mtime": "2026-12-15T00:56:20.538Z",
+		"size": 184868,
+		"path": "../public/1000266178.jpg"
 	},
-	"/assets/servicios-DOZ8ruc1.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-NiCGpSW84g5wSTFwciagEvXrFvU\"",
-		"mtime": "2026-11-04T22:53:06.404Z",
-		"size": 144,
-		"path": "../public/assets/servicios-DOZ8ruc1.js"
+	"/favicon.svg": {
+		"type": "image/svg+xml",
+		"etag": "\"15d-N3WnaUT0YAkGOTN/n0mTEMi3lRU\"",
+		"mtime": "2026-12-15T00:27:23.882Z",
+		"size": 349,
+		"path": "../public/favicon.svg"
 	},
-	"/assets/servicos-BV8AITqG.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"90-gmLhpbmR2j6uSfHn/awfeHfn1OY\"",
-		"mtime": "2026-11-04T22:53:06.404Z",
-		"size": 144,
-		"path": "../public/assets/servicos-BV8AITqG.js"
+	"/robots.txt": {
+		"type": "text/plain; charset=utf-8",
+		"etag": "\"ae-hLVBrSrDdpIw3Xl0dJPRkupPepQ\"",
+		"mtime": "2026-12-15T00:56:20.551Z",
+		"size": 174,
+		"path": "../public/robots.txt"
 	},
-	"/assets/styles-CkYkWYOV.css": {
+	"/assets/anreise-CYeUYhCQ.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-GOOBuqH+CV4If+HpRCGsoH8ERus\"",
+		"mtime": "2026-12-15T01:13:27.145Z",
+		"size": 144,
+		"path": "../public/assets/anreise-CYeUYhCQ.js"
+	},
+	"/assets/buchen-wo9J9j_Q.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"8b-1vNlgMWzCCevUM3P69QRXxgeB6c\"",
+		"mtime": "2026-12-15T01:13:27.147Z",
+		"size": 139,
+		"path": "../public/assets/buchen-wo9J9j_Q.js"
+	},
+	"/assets/book-DTSWDeJi.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"8b-O3g5n1fIvqbF8kQPPpBZjZXGOVE\"",
+		"mtime": "2026-12-15T01:13:27.145Z",
+		"size": 139,
+		"path": "../public/assets/book-DTSWDeJi.js"
+	},
+	"/assets/chambres-CkJTqyjE.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-bbMC5Wi0n4NgxAzDhdLbLPGukHk\"",
+		"mtime": "2026-12-15T01:13:27.148Z",
+		"size": 144,
+		"path": "../public/assets/chambres-CkJTqyjE.js"
+	},
+	"/assets/colca-B1ayPts9.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-W58A/zZXxYScP9MhBCAD8FITAhM\"",
+		"mtime": "2026-12-15T01:13:27.148Z",
+		"size": 144,
+		"path": "../public/assets/colca-B1ayPts9.js"
+	},
+	"/assets/colca-C4yJ-5Xt.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-W8ln4A49L/6J1IRVVu5TID9DRQU\"",
+		"mtime": "2026-12-15T01:13:27.148Z",
+		"size": 144,
+		"path": "../public/assets/colca-C4yJ-5Xt.js"
+	},
+	"/assets/colca-CHVqR7UF.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-G4Mf1fczbE+x1hXM2YDeWYF+m1s\"",
+		"mtime": "2026-12-15T01:13:27.149Z",
+		"size": 144,
+		"path": "../public/assets/colca-CHVqR7UF.js"
+	},
+	"/assets/colca-Ci-fufv-.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-ppCjrfFGrixMoxO1CD0BXa5IsTA\"",
+		"mtime": "2026-12-15T01:13:27.149Z",
+		"size": 144,
+		"path": "../public/assets/colca-Ci-fufv-.js"
+	},
+	"/assets/colca-DwxRKjNX.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-+ks99xIfnPdigKw5ZaiFsm4CBeM\"",
+		"mtime": "2026-12-15T01:13:27.149Z",
+		"size": 144,
+		"path": "../public/assets/colca-DwxRKjNX.js"
+	},
+	"/assets/comment-venir-BQqpc4iH.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-vxRV592SLm2Qy76bAzxB+48XGAs\"",
+		"mtime": "2026-12-15T01:13:27.150Z",
+		"size": 144,
+		"path": "../public/assets/comment-venir-BQqpc4iH.js"
+	},
+	"/assets/como-chegar-O9xTgw1T.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-ah9nOFJTTTQd8wUl4X8OO5b136k\"",
+		"mtime": "2026-12-15T01:13:27.150Z",
+		"size": 144,
+		"path": "../public/assets/como-chegar-O9xTgw1T.js"
+	},
+	"/assets/como-llegar-CEoPX1-U.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-P9tvoTQ0zhDEvomBlDOcf5mjGeQ\"",
+		"mtime": "2026-12-15T01:13:27.150Z",
+		"size": 144,
+		"path": "../public/assets/como-llegar-CEoPX1-U.js"
+	},
+	"/assets/de-BP-c9JBk.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-sNKiB0lVX8xoJWpFYL+TIfhBW2Q\"",
+		"mtime": "2026-12-15T01:13:27.151Z",
+		"size": 144,
+		"path": "../public/assets/de-BP-c9JBk.js"
+	},
+	"/assets/fr-BTA4Ljhg.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-DaC/MxRST9l0TyFkcnSfuBi+Rn8\"",
+		"mtime": "2026-12-15T01:13:27.151Z",
+		"size": 144,
+		"path": "../public/assets/fr-BTA4Ljhg.js"
+	},
+	"/assets/galeria-BX0uuvDW.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-+M2LOhKJK/ipktt94uCYxvyvdCs\"",
+		"mtime": "2026-12-15T01:13:27.151Z",
+		"size": 144,
+		"path": "../public/assets/galeria-BX0uuvDW.js"
+	},
+	"/assets/en-BonOoALC.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-qcHaKxUwuQf4OkotX8rS1QBhNvg\"",
+		"mtime": "2026-12-15T01:13:27.151Z",
+		"size": 144,
+		"path": "../public/assets/en-BonOoALC.js"
+	},
+	"/assets/galeria-CYcMIegM.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-7BFjAAa/c0gTy4y2aATa3SKmN6M\"",
+		"mtime": "2026-12-15T01:13:27.152Z",
+		"size": 144,
+		"path": "../public/assets/galeria-CYcMIegM.js"
+	},
+	"/assets/galerie-fMEjExQh.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-sJHgH7sdFdtRJCVC2AKN4ox8hAw\"",
+		"mtime": "2026-12-15T01:13:27.153Z",
+		"size": 144,
+		"path": "../public/assets/galerie-fMEjExQh.js"
+	},
+	"/assets/galerie-XtvrikKB.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-kuZFx54vXrGVXnn0V1GxVvx+FX4\"",
+		"mtime": "2026-12-15T01:13:27.152Z",
+		"size": 144,
+		"path": "../public/assets/galerie-XtvrikKB.js"
+	},
+	"/assets/gallery-DRWjPB1g.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-glwS8IkZ0KoKojuQSYgcxE1T+f4\"",
+		"mtime": "2026-12-15T01:13:27.153Z",
+		"size": 144,
+		"path": "../public/assets/gallery-DRWjPB1g.js"
+	},
+	"/assets/getting-here-C1lGbfVV.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-QCk8tLGYjsNBs4kJ6lL7steI944\"",
+		"mtime": "2026-12-15T01:13:27.153Z",
+		"size": 144,
+		"path": "../public/assets/getting-here-C1lGbfVV.js"
+	},
+	"/assets/index-D5vJz7z-.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"69016-AwwrnQ2iFo7E60/EdW49KSEb31c\"",
+		"mtime": "2026-12-15T01:13:27.145Z",
+		"size": 430102,
+		"path": "../public/assets/index-D5vJz7z-.js"
+	},
+	"/assets/habitaciones-oAvIGJIm.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-t+olctMBLoEANdZNEAN3O8jVU44\"",
+		"mtime": "2026-12-15T01:13:27.154Z",
+		"size": 144,
+		"path": "../public/assets/habitaciones-oAvIGJIm.js"
+	},
+	"/assets/leistungen-D9AEEJ7r.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-0cHA4RYJO2VphiqkQ0J9rUsTbsY\"",
+		"mtime": "2026-12-15T01:13:27.154Z",
+		"size": 144,
+		"path": "../public/assets/leistungen-D9AEEJ7r.js"
+	},
+	"/assets/media-CvdjBmLX.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"29975-ebIgfv9QUbWbVIlXU0ZFg9E1doI\"",
+		"mtime": "2026-12-15T01:13:27.155Z",
+		"size": 170357,
+		"path": "../public/assets/media-CvdjBmLX.js"
+	},
+	"/assets/pages-DIW5Z8cv.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"3416-bk0EF7zM478b6vu2UvXyjwsjTRA\"",
+		"mtime": "2026-12-15T01:13:27.155Z",
+		"size": 13334,
+		"path": "../public/assets/pages-DIW5Z8cv.js"
+	},
+	"/assets/pt-B_-fYXzx.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-xOn8rYw5yK8h2fW1OpbFY106ykc\"",
+		"mtime": "2026-12-15T01:13:27.155Z",
+		"size": 144,
+		"path": "../public/assets/pt-B_-fYXzx.js"
+	},
+	"/assets/quartos-BskHkcAs.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-Be7nmOPNzPQ/1LIEV2bti6lEpzA\"",
+		"mtime": "2026-12-15T01:13:27.157Z",
+		"size": 144,
+		"path": "../public/assets/quartos-BskHkcAs.js"
+	},
+	"/assets/reservar-DCcLXlrw.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"8b-bm8VPevagUNfnmhk2WQUGPcnudw\"",
+		"mtime": "2026-12-15T01:13:27.157Z",
+		"size": 139,
+		"path": "../public/assets/reservar-DCcLXlrw.js"
+	},
+	"/assets/reserver-DKRPU12_.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"8b-aiRHNpGqdTQKxBNfUvE67keqdf8\"",
+		"mtime": "2026-12-15T01:13:27.158Z",
+		"size": 139,
+		"path": "../public/assets/reserver-DKRPU12_.js"
+	},
+	"/assets/reservar-vrG4193M.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"8b-deQdVIfJBTK+t4yNTwqtS+B8u7o\"",
+		"mtime": "2026-12-15T01:13:27.158Z",
+		"size": 139,
+		"path": "../public/assets/reservar-vrG4193M.js"
+	},
+	"/assets/rooms-DS0HylFS.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-mOqTgrsF9LTuMuO8uyTqIPUe42E\"",
+		"mtime": "2026-12-15T01:13:27.158Z",
+		"size": 144,
+		"path": "../public/assets/rooms-DS0HylFS.js"
+	},
+	"/assets/routes-Cwv-dRG4.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-w5s7DaJ54xQpmn4V6wnWx0ATFQU\"",
+		"mtime": "2026-12-15T01:13:27.159Z",
+		"size": 144,
+		"path": "../public/assets/routes-Cwv-dRG4.js"
+	},
+	"/assets/services-DuNgbojN.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-hKTxsOLIFB1//XcKV3wXuowEfwg\"",
+		"mtime": "2026-12-15T01:13:27.159Z",
+		"size": 144,
+		"path": "../public/assets/services-DuNgbojN.js"
+	},
+	"/assets/servicios-Dj5ttRvD.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-hupHTEtLU4h6sSstrD46K9pro6U\"",
+		"mtime": "2026-12-15T01:13:27.160Z",
+		"size": 144,
+		"path": "../public/assets/servicios-Dj5ttRvD.js"
+	},
+	"/assets/services-Cd1hk_uF.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-jvXhnHCowCBiUyD0A4YXRdS0/rA\"",
+		"mtime": "2026-12-15T01:13:27.159Z",
+		"size": 144,
+		"path": "../public/assets/services-Cd1hk_uF.js"
+	},
+	"/assets/servicos-BfXri6Ss.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-DNkejHZksyEADH1wUXxDcgjWC7Q\"",
+		"mtime": "2026-12-15T01:13:27.160Z",
+		"size": 144,
+		"path": "../public/assets/servicos-BfXri6Ss.js"
+	},
+	"/assets/styles--TqSrVJ5.css": {
 		"type": "text/css; charset=utf-8",
-		"etag": "\"14403-bGUvvnicheJsmLG9beDJVXyTkzo\"",
-		"mtime": "2026-11-04T22:53:06.405Z",
-		"size": 82947,
-		"path": "../public/assets/styles-CkYkWYOV.css"
+		"etag": "\"167a9-VBMen7eeDloK0fHZx8GbRPSoLJg\"",
+		"mtime": "2026-12-15T01:13:27.161Z",
+		"size": 92073,
+		"path": "../public/assets/styles--TqSrVJ5.css"
+	},
+	"/images/cabanaconde-aerea.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1469e-u7Ldmn6UnoFxWimc6BYOCXw27S4\"",
+		"mtime": "2026-12-15T00:24:29.334Z",
+		"size": 83614,
+		"path": "../public/images/cabanaconde-aerea.jpg"
+	},
+	"/assets/zimmer-DokZxNN8.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"90-vyzS1hoJc7JyTO8WdEW+HTVmiiY\"",
+		"mtime": "2026-12-15T01:13:27.161Z",
+		"size": 144,
+		"path": "../public/assets/zimmer-DokZxNN8.js"
+	},
+	"/images/cabanaconde-noche.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"85d9-D1L+70vEQIpDBKIofyEzdmNxDjw\"",
+		"mtime": "2026-12-15T00:24:29.218Z",
+		"size": 34265,
+		"path": "../public/images/cabanaconde-noche.jpg"
+	},
+	"/images/colca-miradores-800.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"119ba-Y66LaZ+7Nj2TZtc23qAOzLJNWPA\"",
+		"mtime": "2026-12-15T00:24:30.625Z",
+		"size": 72122,
+		"path": "../public/images/colca-miradores-800.jpg"
+	},
+	"/images/colca-miradores.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"48441-gvCyGnQDcGKqbm4qSRQMR540iuU\"",
+		"mtime": "2026-12-15T00:24:30.549Z",
+		"size": 296001,
+		"path": "../public/images/colca-miradores.jpg"
+	},
+	"/images/colca-nubes-800.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1100a-alPaVENif0L4j9GYWNfxxbP+dBY\"",
+		"mtime": "2026-12-15T00:24:30.339Z",
+		"size": 69642,
+		"path": "../public/images/colca-nubes-800.jpg"
+	},
+	"/images/colca-nubes.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"46e0c-h8UkAUn0qykG8bBravSRY2MA6yY\"",
+		"mtime": "2026-12-15T00:24:30.265Z",
+		"size": 290316,
+		"path": "../public/images/colca-nubes.jpg"
+	},
+	"/images/colca-sendero-800.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1d410-aw90miAYWjZIOgP7LQm9HDgO88g\"",
+		"mtime": "2026-12-15T00:24:29.798Z",
+		"size": 119824,
+		"path": "../public/images/colca-sendero-800.jpg"
+	},
+	"/images/colca-viajeros-800.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"ed62-8JvMUz5LEVx7n5y1zfwJjEcLKYI\"",
+		"mtime": "2026-12-15T00:24:30.041Z",
+		"size": 60770,
+		"path": "../public/images/colca-viajeros-800.jpg"
+	},
+	"/images/colca-viajeros.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"3608d-Fu53UmBfao1HW1MH40QVMpwN4+U\"",
+		"mtime": "2026-12-15T00:24:29.971Z",
+		"size": 221325,
+		"path": "../public/images/colca-viajeros.jpg"
+	},
+	"/images/colca-sendero.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"77c33-1AYFONTht7sTOWiUgKZGt2HTfys\"",
+		"mtime": "2026-12-15T00:24:29.672Z",
+		"size": 490547,
+		"path": "../public/images/colca-sendero.jpg"
+	},
+	"/images/museo-juanita.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"dff5-olm18FoZOh4afUZMHjpsXMI3Ua8\"",
+		"mtime": "2026-12-15T00:24:29.271Z",
+		"size": 57333,
+		"path": "../public/images/museo-juanita.jpg"
+	},
+	"/images/oasis-sangalle-800.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16645-U4QfUqKYgN3t7QglV1AmO581V0Y\"",
+		"mtime": "2026-12-15T00:24:29.179Z",
+		"size": 91717,
+		"path": "../public/images/oasis-sangalle-800.jpg"
+	},
+	"/images/plaza-cabanaconde.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"8f82-Blw3WOONiDrg/D3YxpidHU/13jY\"",
+		"mtime": "2026-12-15T00:24:29.376Z",
+		"size": 36738,
+		"path": "../public/images/plaza-cabanaconde.jpg"
+	},
+	"/images/oasis-sangalle.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"5e428-23tiiU0fveKUNuRUofuzdv0vFKg\"",
+		"mtime": "2026-12-15T00:24:29.076Z",
+		"size": 386088,
+		"path": "../public/images/oasis-sangalle.jpg"
 	},
 	"/IMG_20260530_064716969_HDR.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"337023-i6h/X8PGQSB+LLky8HXxqlr3TDA\"",
-		"mtime": "2026-11-04T22:53:08.153Z",
+		"mtime": "2026-12-15T00:56:20.550Z",
 		"size": 3371043,
 		"path": "../public/IMG_20260530_064716969_HDR.jpg"
 	}
@@ -255,11 +486,11 @@ var findRouteRules = /* @__PURE__ */ (() => {
 		return r;
 	};
 })();
-var _lazy_jOjAyZ = defineLazyEventHandler(() => import("./_chunks/ssr-renderer.mjs"));
+var _lazy_dgcxjC = defineLazyEventHandler(() => import("./_chunks/ssr-renderer.mjs"));
 var findRoute = /* @__PURE__ */ (() => {
 	const data = {
 		route: "/**",
-		handler: _lazy_jOjAyZ
+		handler: _lazy_dgcxjC
 	};
 	return ((_m, p) => {
 		return {

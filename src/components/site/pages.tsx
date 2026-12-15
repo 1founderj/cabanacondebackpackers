@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { getDict } from "@/content/i18n";
+import { MEDIA_COPY } from "@/content/media";
 import {
   BUSINESS,
   BUSES,
@@ -9,13 +10,22 @@ import {
   mapsUrl,
   type Locale,
 } from "@/content/site-data";
+import {
+  ArrivalFeature,
+  ColcaHero,
+  ColcaPlaces,
+  HeroPhoto,
+  HomeGallery,
+  PhotoPromo,
+} from "./media";
 import { SiteLayout } from "./SiteLayout";
-import { ArrowIcon, DataNotice, MountainArt, PageIntro, PhoneLink, WaButton, roomList } from "./ui";
+import { ArrowIcon, DataNotice, PageIntro, PhoneLink, WaButton, roomList } from "./ui";
 
 /* ---------------- P1 · Inicio ---------------- */
 export function HomePage({ lang }: { lang: Locale }) {
   const t = getDict(lang);
   const h = t.home;
+  const media = MEDIA_COPY[lang];
 
   return (
     <SiteLayout lang={lang} page="home">
@@ -36,11 +46,14 @@ export function HomePage({ lang }: { lang: Locale }) {
               {t.common.seeRooms}
             </Link>
           </div>
+          <div className="mt-5">
+            <Link to={PATHS.gallery[lang]} className="link-arrow">
+              {media.homeGallery.link} <ArrowIcon />
+            </Link>
+          </div>
         </div>
         <div className="lg:col-span-5">
-          <div className="media-arch aspect-[4/5] max-w-md mx-auto lg:ml-auto">
-            <MountainArt />
-          </div>
+          <HeroPhoto lang={lang} />
         </div>
       </section>
 
@@ -78,6 +91,8 @@ export function HomePage({ lang }: { lang: Locale }) {
           ))}
         </ol>
       </section>
+
+      <HomeGallery lang={lang} />
 
       <section className="section section-alt">
         <div className="container-wide grid gap-10 md:grid-cols-2 items-center">
@@ -192,6 +207,8 @@ export function RoomsPage({ lang }: { lang: Locale }) {
         </div>
         <Policies lang={lang} />
       </section>
+
+      <PhotoPromo lang={lang} />
     </SiteLayout>
   );
 }
@@ -246,6 +263,8 @@ export function ServicesPage({ lang }: { lang: Locale }) {
         ))}
         <WaButton message={t.wa.general}>{t.common.askWhatsapp}</WaButton>
       </div>
+
+      <PhotoPromo lang={lang} />
     </SiteLayout>
   );
 }
@@ -260,6 +279,9 @@ export function ColcaPage({ lang }: { lang: Locale }) {
       <PageIntro eyebrow={c.intro.eyebrow} title={c.intro.title}>
         <p className="notice">{c.intro.notice}</p>
       </PageIntro>
+
+      <ColcaHero lang={lang} />
+      <ColcaPlaces lang={lang} />
 
       <section className="container-lg grid gap-10 md:grid-cols-2 pb-16">
         <div>
@@ -328,6 +350,8 @@ export function GettingHerePage({ lang }: { lang: Locale }) {
         </div>
       </PageIntro>
 
+      <ArrivalFeature lang={lang} />
+
       <section className="container-lg pb-16">
         <div className="overflow-x-auto">
           <table className="table-data">
@@ -379,6 +403,7 @@ export function GettingHerePage({ lang }: { lang: Locale }) {
 }
 
 /* ---------------- P6 · Reservar ---------------- */
+
 export function BookPage({ lang }: { lang: Locale }) {
   const t = getDict(lang);
   const b = t.book;
@@ -425,6 +450,10 @@ export function BookPage({ lang }: { lang: Locale }) {
           </div>
         </div>
       </section>
+
+      <PhotoPromo lang={lang} />
     </SiteLayout>
   );
 }
+
+export { GalleryPage } from "./media";

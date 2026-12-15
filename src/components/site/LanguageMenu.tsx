@@ -45,7 +45,7 @@ export function LanguageMenu({
           type="button"
           aria-label={`${t.nav.language}: ${t.label}`}
           className={cn(
-            "group inline-flex min-h-[44px] items-center gap-2 rounded-full border border-border/80",
+            "language-menu__button group inline-flex min-h-[44px] items-center gap-2 rounded-full border border-border/80",
             "bg-card/50 px-3 text-sm font-semibold text-foreground/90",
             "transition-[background-color,border-color,box-shadow,transform] duration-200",
             "hover:-translate-y-px hover:border-primary/40 hover:bg-card hover:text-foreground",
@@ -57,16 +57,16 @@ export function LanguageMenu({
             aria-hidden="true"
             className="size-4 text-primary transition-transform duration-300 group-data-[state=open]:rotate-[18deg]"
           />
-          <span lang={locale} className="hidden sm:inline">
+          <span lang={locale} className="language-menu__label hidden sm:inline">
             {t.label}
           </span>
           {/* En móvil, solo la sigla para no empujar el menú. */}
-          <span aria-hidden="true" className="sm:hidden">
+          <span aria-hidden="true" className="language-menu__label sm:hidden">
             {t.shortLabel}
           </span>
           <ChevronDown
             aria-hidden="true"
-            className="size-3.5 opacity-50 transition-transform duration-200 group-data-[state=open]:rotate-180"
+            className="language-menu__chevron size-3.5 opacity-50 transition-transform duration-200 group-data-[state=open]:rotate-180"
           />
         </button>
       </DropdownMenuTrigger>
